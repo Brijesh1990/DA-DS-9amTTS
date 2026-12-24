@@ -1,0 +1,47 @@
+
+  software installation .....
+
+  1) IDE visual studio code 
+
+     https://code.visualstudio.com/download
+
+  2) excel verify systems
+  
+  3) Xammp install
+
+     https://www.apachefriends.org/download_success.html
+
+  4) download and install mysqlWorkbench
+
+     https://dev.mysql.com/downloads/file/?id=563367
+
+  5) download and install mongoDB compass
+
+     https://www.mongodb.com/try/download/compass
+
+  6) download and install python 
+
+     https://www.python.org/downloads/ 
+
+  7) download and install pycharm(IDE python)
+
+     https://www.jetbrains.com/pycharm/download/?section=windows
+
+  8) download and install jupyter notebook for python 
+
+     https://jupyter.org/install
+
+      1. pip install notebook
+      2. jupyter notebook
+
+  9) download SQLite broswer database
+    
+     https://sqlitebrowser.org/dl/
+
+ 
+
+     
+       
+            
+      
+   
